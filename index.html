@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Web Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="box">
+        <h3>Signup Form</h3>
+        <form id="signupForm">
+            <input type="text" id="userName" placeholder="Enter Name" required>
+            <input type="email" id="userEmail" placeholder="Enter Email" required>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="displayArea"></div>
+    </div>
+
+    <div class="box">
+        <h3>Item Details</h3>
+        <p>
+            Samsung Galaxy S24 Ultra is the latest flagship.
+            <span id="dots">...</span>
+            <span id="moreText" class="hide">
+                It comes with a 200MP camera, AI features, and a powerful Snapdragon processor.
+            </span>
+        </p>
+        <button onclick="toggleDetails()" id="readBtn">Read more</button>
+    </div>
+
+    <div class="box">
+        <h3>Student Records</h3>
+        <form id="studentForm">
+            <input type="text" id="stdName" placeholder="Student Name" required>
+            <input type="text" id="stdClass" placeholder="Class" required>
+            <button type="submit">Add to List</button>
+        </form>
+
+        <table id="myTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Class</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div id="editBox" class="hide">
+            <h4>Edit Record</h4>
+            <input type="text" id="editName">
+            <input type="text" id="editClass">
+            <button onclick="updateStudent()">Update</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
